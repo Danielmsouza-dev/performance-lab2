@@ -1,0 +1,34 @@
+/* Estilos desnecessários e não minificados */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.gallery img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+/* Estilos mortos (não aplicados) */
+.unused-class {
+    color: red;
+    font-size: 99px;
+}
+@media (max-width: 600px) {
+    .gallery img {
+        max-width: 100%;
+    }
+}
